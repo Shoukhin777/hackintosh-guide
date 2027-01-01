@@ -1,0 +1,23 @@
+# Hackintosh Guide
+
+> A complete guide to macOS on a normal PC: parts, BIOS, USB stick, EFI folder, config, graphics, USB map, installation, updates and troubleshooting. For macOS 26 Tahoe and older.
+
+- README.md
+- docs/01-before-you-start.md: 1. Before you start
+- docs/02-hardware.md: 2. Check your hardware
+- docs/03-bios.md: 3. Set the BIOS
+- docs/04-usb-stick.md: 4. Make the USB stick
+- docs/05-efi-folder.md: 5. Build the EFI folder
+- docs/06-config.md: 6. Write the config
+- docs/07-graphics.md: 7. Set the graphics
+- docs/08-usb-map.md: 8. Map the USB ports
+- docs/09-install.md: 9. Install macOS
+- docs/10-after-install.md: 10. After the installation
+- docs/11-laptops-and-amd.md: 11. Laptops and AMD
+- docs/12-two-systems.md: 12. Two systems on one PC
+- docs/13-troubleshooting.md: 13. When it does not start
+- docs/14-tahoe.md: 14. macOS 26 Tahoe
+- docs/15-words-and-sources.md: 15. Words and sources
+- CHECKLIST.md
+
+Limits: The steps come from the official OpenCore documents. They were not tried on every kind of PC. macOS 27 and later do not run on Intel computers. Apple allows macOS only on its own computers.

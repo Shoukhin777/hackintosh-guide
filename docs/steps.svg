@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" font-family="Barlow Semi Condensed,Arial Narrow,Arial,sans-serif" role="img" aria-label="The eight steps of a Hackintosh build and the tool for each"><rect width="1200" height="520" rx="10" fill="#2B4A66"/>
+<path d="M150 150H1070Q1150 150 1150 230V290Q1150 370 1070 370H150" fill="none" stroke="#FF5410" stroke-width="12" stroke-linecap="round"/>
+<circle cx="150" cy="150" r="38" fill="#F4EEDF"/><text x="150" y="164" text-anchor="middle" font-size="40" font-weight="700" fill="#191B15">1</text><text x="150" y="226" text-anchor="middle" font-size="27" font-weight="700" fill="#F4EEDF">Check the parts</text>
+<text x="150" y="256" text-anchor="middle" font-size="22" fill="#FFC04D">hardware-check</text>
+<circle cx="420" cy="150" r="38" fill="#F4EEDF"/><text x="420" y="164" text-anchor="middle" font-size="40" font-weight="700" fill="#191B15">2</text><text x="420" y="226" text-anchor="middle" font-size="27" font-weight="700" fill="#F4EEDF">Set the BIOS</text>
+<circle cx="690" cy="150" r="38" fill="#F4EEDF"/><text x="690" y="164" text-anchor="middle" font-size="40" font-weight="700" fill="#191B15">3</text><text x="690" y="226" text-anchor="middle" font-size="27" font-weight="700" fill="#F4EEDF">Make the USB stick</text>
+<circle cx="960" cy="150" r="38" fill="#F4EEDF"/><text x="960" y="164" text-anchor="middle" font-size="40" font-weight="700" fill="#191B15">4</text><text x="960" y="226" text-anchor="middle" font-size="27" font-weight="700" fill="#F4EEDF">EFI folder and config</text>
+<text x="960" y="256" text-anchor="middle" font-size="22" fill="#FFC04D">efi-check</text>
+<circle cx="960" cy="370" r="38" fill="#F4EEDF"/><text x="960" y="384" text-anchor="middle" font-size="40" font-weight="700" fill="#191B15">5</text><text x="960" y="446" text-anchor="middle" font-size="27" font-weight="700" fill="#F4EEDF">Graphics and USB map</text>
+<text x="960" y="476" text-anchor="middle" font-size="22" fill="#FFC04D">graphics-helper</text>
+<text x="960" y="502" text-anchor="middle" font-size="22" fill="#FFC04D">usb-map-check</text>
+<circle cx="690" cy="370" r="38" fill="#F4EEDF"/><text x="690" y="384" text-anchor="middle" font-size="40" font-weight="700" fill="#191B15">6</text><text x="690" y="446" text-anchor="middle" font-size="27" font-weight="700" fill="#F4EEDF">Install macOS</text>
+<text x="690" y="476" text-anchor="middle" font-size="22" fill="#FFC04D">log-explainer</text>
+<circle cx="420" cy="370" r="38" fill="#F4EEDF"/><text x="420" y="384" text-anchor="middle" font-size="40" font-weight="700" fill="#191B15">7</text><text x="420" y="446" text-anchor="middle" font-size="27" font-weight="700" fill="#F4EEDF">Finish it</text>
+<text x="420" y="476" text-anchor="middle" font-size="22" fill="#FFC04D">update-check</text>
+<circle cx="150" cy="370" r="38" fill="#F4EEDF"/><text x="150" y="384" text-anchor="middle" font-size="40" font-weight="700" fill="#191B15">8</text><text x="150" y="446" text-anchor="middle" font-size="27" font-weight="700" fill="#F4EEDF">Ask for help</text>
+<text x="150" y="476" text-anchor="middle" font-size="22" fill="#FFC04D">safe-share</text>
+<text x="60" y="66" font-size="34" font-weight="700" fill="#F4EEDF">From a PC to a working macOS</text></svg>
