@@ -16,7 +16,7 @@ If Windows is on the same disk, do not replace its `EFI` folder. See [chapter 12
 
 **macOS 15 and older:** find the name of your sound chip, for example ALC897, in the manual of the board. Look it up in the [list of AppleALC](https://github.com/acidanthera/AppleALC/wiki/Supported-codecs) and try the numbers one by one with the boot argument `alcid=`, such as `alcid=11`. When one works, enter it for good as `layout-id` under DeviceProperties.
 
-**macOS 26:** the sound jacks of the board do not work, see [chapter 14](14-tahoe.md). Use HDMI, DisplayPort, a USB headset, or a small USB sound adapter.
+**macOS 26:** the sound jacks of the board need an extra kext, see [chapter 14](14-tahoe.md#sound-jacks-on-macos-26). HDMI, DisplayPort, a USB headset and a small USB sound adapter work without it.
 
 ## 3. Network and Bluetooth
 

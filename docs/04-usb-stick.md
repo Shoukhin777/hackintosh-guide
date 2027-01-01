@@ -10,7 +10,7 @@ There are two kinds of installer. The **recovery installer** is small, can be ma
 
 ## Get OpenCore
 
-Download the newest release from [acidanthera/OpenCorePkg](https://github.com/acidanthera/OpenCorePkg/releases). On 1 January 2027 that is 1.0.8. Take the DEBUG file for the first build: it writes a log that tells you what went wrong. Unpack it.
+Download the newest release from [acidanthera/OpenCorePkg](https://github.com/acidanthera/OpenCorePkg/releases). On 1 January 2027 that is 1.0.9. Take the DEBUG file for the first build: it writes a log that tells you what went wrong. Unpack it.
 
 macOS 26 needs OpenCore 1.0.5 or later.
 

@@ -1,6 +1,6 @@
 # Hackintosh Guide
 
-macOS on a normal PC, from choosing the parts to the last update. Checked on 1 January 2027, for macOS 26 Tahoe and older, with OpenCore 1.0.8.
+macOS on a normal PC, from choosing the parts to the last update. Checked on 1 January 2027, for macOS 26 Tahoe and older, with OpenCore 1.0.9.
 
 **Created and owned by Shoukhin.** Free to read and to copy under the MIT license.
 
